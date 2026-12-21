@@ -1,369 +1,369 @@
 {
   "SBI Aggressive Hybrid Fund": {
-    "r1y": 6.72,
-    "r3y": 12,
-    "r5y": 10.69,
-    "asOf": "2026-12-11"
+    "r1y": 5.95,
+    "r3y": 11.42,
+    "r5y": 10.99,
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Aggressive Hybrid Fund": {
-    "r1y": 3.24,
-    "r3y": 12.28,
-    "r5y": 14.67,
-    "asOf": "2026-12-11"
+    "r1y": 3.5,
+    "r3y": 11.69,
+    "r5y": 15.22,
+    "asOf": "2026-12-18"
   },
   "HDFC Hybrid Equity Fund": {
-    "r1y": -0.95,
-    "r3y": 7.38,
-    "r5y": 10,
-    "asOf": "2026-12-11"
+    "r1y": -1.16,
+    "r3y": 6.69,
+    "r5y": 10.23,
+    "asOf": "2026-12-18"
   },
   "Nippon India Aggressive Hybrid Fund": {
-    "r1y": 3.57,
-    "r3y": 9.88,
-    "r5y": 11.42,
-    "asOf": "2026-12-11"
+    "r1y": 3.8,
+    "r3y": 9.25,
+    "r5y": 11.91,
+    "asOf": "2026-12-18"
   },
   "Edelweiss Aggressive Hybrid Fund": {
-    "r1y": 7.88,
-    "r3y": 12.78,
-    "r5y": 13.87,
-    "asOf": "2026-12-11"
+    "r1y": 7.82,
+    "r3y": 12.18,
+    "r5y": 14.43,
+    "asOf": "2026-12-18"
   },
   "Axis Aggressive Hybrid Fund": {
-    "r1y": 6.99,
-    "r3y": 10.62,
-    "r5y": 7.8,
-    "asOf": "2026-12-11"
+    "r1y": 6.64,
+    "r3y": 9.9,
+    "r5y": 8.2,
+    "asOf": "2026-12-18"
   },
   "Bandhan Aggressive Hybrid Fund": {
-    "r1y": 12.77,
-    "r3y": 15.39,
-    "r5y": 13.2,
-    "asOf": "2026-12-11"
+    "r1y": 13.37,
+    "r3y": 14.74,
+    "r5y": 13.61,
+    "asOf": "2026-12-18"
   },
   "Kotak Aggressive Hybrid Fund": {
-    "r1y": 7.72,
-    "r3y": 12.27,
-    "r5y": 12.26,
-    "asOf": "2026-12-11"
+    "r1y": 8.2,
+    "r3y": 11.66,
+    "r5y": 12.77,
+    "asOf": "2026-12-18"
   },
   "ABSL Aggressive Hybrid Fund": {
-    "r1y": 4.33,
-    "r3y": 10.17,
-    "r5y": 9.45,
-    "asOf": "2026-12-11"
+    "r1y": 3.83,
+    "r3y": 9.47,
+    "r5y": 9.85,
+    "asOf": "2026-12-18"
   },
   "Mirae Asset Aggressive Hybrid Fund": {
-    "r1y": 8.01,
-    "r3y": 11.81,
-    "r5y": 11.15,
-    "asOf": "2026-12-11"
+    "r1y": 7.49,
+    "r3y": 11.15,
+    "r5y": 11.54,
+    "asOf": "2026-12-18"
   },
   "UTI Aggressive Hybrid Fund": {
-    "r1y": 1.52,
-    "r3y": 10.02,
-    "r5y": 11.44,
-    "asOf": "2026-12-11"
+    "r1y": 0.57,
+    "r3y": 9.15,
+    "r5y": 11.81,
+    "asOf": "2026-12-18"
   },
   "DSP Aggressive Hybrid Fund": {
-    "r1y": 2.74,
-    "r3y": 10.43,
-    "r5y": 10.29,
-    "asOf": "2026-12-11"
+    "r1y": 3.18,
+    "r3y": 9.77,
+    "r5y": 10.71,
+    "asOf": "2026-12-18"
   },
   "Tata Aggressive Hybrid Fund": {
-    "r1y": 1.57,
-    "r3y": 8.07,
-    "r5y": 9.15,
-    "asOf": "2026-12-11"
+    "r1y": 1.04,
+    "r3y": 7.34,
+    "r5y": 9.66,
+    "asOf": "2026-12-18"
   },
   "Invesco India Aggressive Hybrid Fund": {
-    "r1y": 0.56,
-    "r3y": 10.1,
-    "r5y": 10.68,
-    "asOf": "2026-12-11"
+    "r1y": -0.03,
+    "r3y": 9.26,
+    "r5y": 10.86,
+    "asOf": "2026-12-18"
   },
   "HDFC Balanced Advantage Fund": {
-    "r1y": 3.51,
-    "r3y": 10.09,
-    "r5y": 15.06,
-    "asOf": "2026-12-11"
+    "r1y": 3.24,
+    "r3y": 9.35,
+    "r5y": 15.48,
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Balanced Advantage Fund": {
-    "r1y": 7.12,
-    "r3y": 11.32,
-    "r5y": 11.53,
-    "asOf": "2026-12-11"
+    "r1y": 6.62,
+    "r3y": 10.78,
+    "r5y": 11.65,
+    "asOf": "2026-12-18"
   },
   "ABSL Balanced Advantage Fund": {
-    "r1y": 9.21,
-    "r3y": 12.15,
-    "r5y": 11.32,
-    "asOf": "2026-12-11"
+    "r1y": 8.74,
+    "r3y": 11.64,
+    "r5y": 11.58,
+    "asOf": "2026-12-18"
   },
   "Axis Balanced Advantage Fund": {
-    "r1y": 6.61,
-    "r3y": 11.97,
-    "r5y": 10.8,
-    "asOf": "2026-12-11"
+    "r1y": 6.36,
+    "r3y": 11.13,
+    "r5y": 10.96,
+    "asOf": "2026-12-18"
   },
   "Nippon India Balanced Advantage Fund": {
-    "r1y": 6.83,
-    "r3y": 10.48,
-    "r5y": 10.8,
-    "asOf": "2026-12-11"
+    "r1y": 6.84,
+    "r3y": 9.89,
+    "r5y": 10.98,
+    "asOf": "2026-12-18"
   },
   "Bandhan Balanced Advantage Fund": {
-    "r1y": 7.16,
-    "r3y": 10.11,
-    "r5y": 8.86,
-    "asOf": "2026-12-11"
+    "r1y": 6.57,
+    "r3y": 9.62,
+    "r5y": 8.98,
+    "asOf": "2026-12-18"
   },
   "Edelweiss Balanced Advantage Fund": {
-    "r1y": 9.37,
-    "r3y": 11.14,
-    "r5y": 10.75,
-    "asOf": "2026-12-11"
+    "r1y": 9.05,
+    "r3y": 10.48,
+    "r5y": 10.96,
+    "asOf": "2026-12-18"
   },
   "Invesco India Balanced Advantage Fund": {
-    "r1y": 3.24,
-    "r3y": 8.91,
-    "r5y": 9.92,
-    "asOf": "2026-12-11"
+    "r1y": 2.77,
+    "r3y": 8.11,
+    "r5y": 10.16,
+    "asOf": "2026-12-18"
   },
   "Tata Balanced Advantage Fund": {
-    "r1y": 2.21,
-    "r3y": 7.56,
-    "r5y": 9.22,
-    "asOf": "2026-12-11"
+    "r1y": 2.24,
+    "r3y": 7.09,
+    "r5y": 9.44,
+    "asOf": "2026-12-18"
   },
   "Kotak Balanced Advantage Fund": {
-    "r1y": 6.38,
-    "r3y": 9.98,
-    "r5y": 10.01,
-    "asOf": "2026-12-11"
+    "r1y": 6.04,
+    "r3y": 9.47,
+    "r5y": 10.1,
+    "asOf": "2026-12-18"
   },
   "Mirae Asset Balanced Advantage Fund": {
-    "r1y": 7.89,
-    "r3y": 10.45,
+    "r1y": 7.65,
+    "r3y": 9.91,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "SBI Balanced Advantage Fund": {
-    "r1y": 2.66,
-    "r3y": 9.67,
-    "r5y": 10.79,
-    "asOf": "2026-12-11"
+    "r1y": 2.21,
+    "r3y": 9.23,
+    "r5y": 10.91,
+    "asOf": "2026-12-18"
   },
   "DSP Dynamic Asset Allocation Fund": {
-    "r1y": 7.89,
-    "r3y": 11.1,
-    "r5y": 10.04,
-    "asOf": "2026-12-11"
+    "r1y": 7.81,
+    "r3y": 10.59,
+    "r5y": 10.18,
+    "asOf": "2026-12-18"
   },
   "Parag Parikh Dynamic Asset Allocation Fund": {
-    "r1y": 3.89,
+    "r1y": 3.88,
     "r3y": null,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Nippon India Multi Asset Allocation Fund": {
-    "r1y": 6.74,
-    "r3y": 16.05,
-    "r5y": 14.85,
-    "asOf": "2026-12-11"
+    "r1y": 5.93,
+    "r3y": 15.32,
+    "r5y": 15.05,
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Multi Asset Fund": {
-    "r1y": 1.32,
-    "r3y": 12.64,
-    "r5y": 15.33,
-    "asOf": "2026-12-11"
+    "r1y": 0.63,
+    "r3y": 11.9,
+    "r5y": 15.7,
+    "asOf": "2026-12-18"
   },
   "SBI Multi Asset Allocation Fund": {
-    "r1y": 3.98,
-    "r3y": 12.76,
-    "r5y": 13.21,
-    "asOf": "2026-12-11"
+    "r1y": 3.2,
+    "r3y": 11.94,
+    "r5y": 13.28,
+    "asOf": "2026-12-18"
   },
   "ABSL Multi Asset Allocation Fund": {
-    "r1y": 8.72,
-    "r3y": 15.45,
+    "r1y": 7.23,
+    "r3y": 14.65,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Axis Multi Asset Allocation Fund": {
-    "r1y": 6.92,
-    "r3y": 13.51,
-    "r5y": 9.21,
-    "asOf": "2026-12-11"
+    "r1y": 6.34,
+    "r3y": 12.97,
+    "r5y": 9.64,
+    "asOf": "2026-12-18"
   },
   "UTI Multi Asset Allocation Fund": {
-    "r1y": 2.29,
-    "r3y": 12.63,
-    "r5y": 13.72,
-    "asOf": "2026-12-11"
+    "r1y": 1.26,
+    "r3y": 11.77,
+    "r5y": 13.81,
+    "asOf": "2026-12-18"
   },
   "Tata Multi Asset Allocation Fund": {
-    "r1y": 0.85,
-    "r3y": 11.23,
-    "r5y": 11.86,
-    "asOf": "2026-12-11"
+    "r1y": 0.32,
+    "r3y": 10.4,
+    "r5y": 12.07,
+    "asOf": "2026-12-18"
   },
   "HDFC Multi Asset Allocation Fund": {
-    "r1y": 3.71,
-    "r3y": 11.37,
-    "r5y": 11.29,
-    "asOf": "2026-12-11"
+    "r1y": 3.01,
+    "r3y": 10.72,
+    "r5y": 11.39,
+    "asOf": "2026-12-18"
   },
   "Mirae Asset Multi Asset Allocation Fund": {
-    "r1y": 8.26,
+    "r1y": 6.97,
     "r3y": null,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "DSP Multi Asset Allocation Fund": {
-    "r1y": 7.05,
-    "r3y": 16.59,
+    "r1y": 6.42,
+    "r3y": 15.92,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Kotak Multi Asset Allocation Fund": {
-    "r1y": 6.65,
-    "r3y": 15.46,
+    "r1y": 4.88,
+    "r3y": 14.59,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Bandhan Multi Asset Allocation Fund": {
-    "r1y": 6.13,
+    "r1y": 4.91,
     "r3y": null,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Invesco India Multi Asset Allocation Fund": {
-    "r1y": 5.75,
+    "r1y": 4.47,
     "r3y": null,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Parag Parikh Conservative Hybrid Fund": {
-    "r1y": 4.06,
-    "r3y": 8.51,
-    "r5y": 9.04,
-    "asOf": "2026-12-11"
+    "r1y": 4.26,
+    "r3y": 8.24,
+    "r5y": 9.11,
+    "asOf": "2026-12-18"
   },
   "Nippon India Conservative Hybrid Fund": {
-    "r1y": 6.15,
-    "r3y": 8.6,
-    "r5y": 8.29,
-    "asOf": "2026-12-11"
+    "r1y": 6.23,
+    "r3y": 8.45,
+    "r5y": 8.36,
+    "asOf": "2026-12-18"
   },
   "UTI Conservative Hybrid Fund": {
-    "r1y": 2.61,
-    "r3y": 7.46,
-    "r5y": 7.31,
-    "asOf": "2026-12-11"
+    "r1y": 2.37,
+    "r3y": 7.12,
+    "r5y": 7.38,
+    "asOf": "2026-12-18"
   },
   "SBI Conservative Hybrid Fund": {
-    "r1y": 4.72,
-    "r3y": 8.13,
-    "r5y": 8.12,
-    "asOf": "2026-12-11"
+    "r1y": 5.11,
+    "r3y": 7.87,
+    "r5y": 8.25,
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Conservative Hybrid Fund": {
-    "r1y": 4.68,
-    "r3y": 8.74,
-    "r5y": 8.6,
-    "asOf": "2026-12-11"
+    "r1y": 4.74,
+    "r3y": 8.46,
+    "r5y": 8.75,
+    "asOf": "2026-12-18"
   },
   "Axis Conservative Hybrid Fund": {
-    "r1y": 2.98,
-    "r3y": 6.89,
-    "r5y": 6.15,
-    "asOf": "2026-12-11"
+    "r1y": 2.74,
+    "r3y": 6.53,
+    "r5y": 6.27,
+    "asOf": "2026-12-18"
   },
   "HDFC Hybrid Debt Fund": {
-    "r1y": 2,
-    "r3y": 6.65,
-    "r5y": 7.12,
-    "asOf": "2026-12-11"
+    "r1y": 1.9,
+    "r3y": 6.37,
+    "r5y": 7.17,
+    "asOf": "2026-12-18"
   },
   "UTI Banking & PSU Debt Fund": {
-    "r1y": 6.06,
-    "r3y": 7.43,
-    "r5y": 7.87,
-    "asOf": "2026-12-11"
+    "r1y": 6.12,
+    "r3y": 7.35,
+    "r5y": 7.89,
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Banking and PSU Debt Fund": {
-    "r1y": 4.58,
-    "r3y": 6.95,
-    "r5y": 6.54,
-    "asOf": "2026-12-11"
+    "r1y": 4.48,
+    "r3y": 6.87,
+    "r5y": 6.53,
+    "asOf": "2026-12-18"
   },
   "DSP Banking & PSU Debt Fund": {
-    "r1y": 3.63,
-    "r3y": 6.64,
-    "r5y": 5.94,
-    "asOf": "2026-12-11"
+    "r1y": 3.57,
+    "r3y": 6.48,
+    "r5y": 5.92,
+    "asOf": "2026-12-18"
   },
   "Kotak Banking and PSU Debt Fund": {
-    "r1y": 4.36,
-    "r3y": 7.03,
-    "r5y": 6.38,
-    "asOf": "2026-12-11"
+    "r1y": 4.39,
+    "r3y": 6.95,
+    "r5y": 6.36,
+    "asOf": "2026-12-18"
   },
   "Bandhan Banking and PSU Debt Fund": {
-    "r1y": 5.34,
-    "r3y": 6.98,
-    "r5y": 6.29,
-    "asOf": "2026-12-11"
+    "r1y": 5.4,
+    "r3y": 6.91,
+    "r5y": 6.3,
+    "asOf": "2026-12-18"
   },
   "Invesco India Banking and PSU Fund": {
-    "r1y": 4.37,
-    "r3y": 6.93,
-    "r5y": 5.57,
-    "asOf": "2026-12-11"
+    "r1y": 4.33,
+    "r3y": 6.81,
+    "r5y": 5.56,
+    "asOf": "2026-12-18"
   },
   "HDFC Banking and PSU Debt Fund": {
-    "r1y": 4,
-    "r3y": 6.79,
+    "r1y": 4.04,
+    "r3y": 6.68,
     "r5y": 6.15,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Nippon India Banking and PSU Debt Fund": {
-    "r1y": 4.28,
-    "r3y": 6.87,
-    "r5y": 6.18,
-    "asOf": "2026-12-11"
+    "r1y": 4.31,
+    "r3y": 6.75,
+    "r5y": 6.17,
+    "asOf": "2026-12-18"
   },
   "SBI Banking and PSU Debt Fund": {
-    "r1y": 4.66,
-    "r3y": 7.04,
-    "r5y": 6.17,
-    "asOf": "2026-12-11"
+    "r1y": 4.89,
+    "r3y": 6.97,
+    "r5y": 6.2,
+    "asOf": "2026-12-18"
   },
   "Edelweiss Banking and PSU Debt Fund": {
-    "r1y": 4.25,
-    "r3y": 6.96,
+    "r1y": 4.35,
+    "r3y": 6.86,
     "r5y": 5.95,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "ABSL Banking and PSU Debt Fund": {
-    "r1y": 3.92,
-    "r3y": 6.72,
-    "r5y": 6.16,
-    "asOf": "2026-12-11"
+    "r1y": 4.02,
+    "r3y": 6.61,
+    "r5y": 6.17,
+    "asOf": "2026-12-18"
   },
   "Mirae Asset Banking and PSU Fund": {
-    "r1y": 4.04,
-    "r3y": 6.71,
-    "r5y": 5.89,
-    "asOf": "2026-12-11"
+    "r1y": 4.06,
+    "r3y": 6.59,
+    "r5y": 5.9,
+    "asOf": "2026-12-18"
   },
   "Axis Banking & PSU Debt Fund": {
-    "r1y": 4.36,
-    "r3y": 6.77,
+    "r1y": 4.39,
+    "r3y": 6.68,
     "r5y": 6.15,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Tata Banking & PSU Debt Fund": {
     "r1y": 6.98,
@@ -372,40 +372,40 @@
     "asOf": "2024-06-14"
   },
   "ICICI Prudential Corporate Bond Fund": {
-    "r1y": 4.8,
-    "r3y": 7.13,
-    "r5y": 6.68,
-    "asOf": "2026-12-11"
+    "r1y": 4.79,
+    "r3y": 7.07,
+    "r5y": 6.69,
+    "asOf": "2026-12-18"
   },
   "HDFC Corporate Bond Fund": {
-    "r1y": 3.63,
-    "r3y": 6.72,
-    "r5y": 6.11,
-    "asOf": "2026-12-11"
+    "r1y": 3.62,
+    "r3y": 6.63,
+    "r5y": 6.1,
+    "asOf": "2026-12-18"
   },
   "SBI Corporate Bond Fund": {
-    "r1y": 4.25,
-    "r3y": 7.02,
+    "r1y": 4.31,
+    "r3y": 6.93,
     "r5y": 6.27,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Nippon India Corporate Bond Fund": {
-    "r1y": 4.43,
-    "r3y": 7.27,
+    "r1y": 4.47,
+    "r3y": 7.15,
     "r5y": 6.69,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Axis Corporate Bond Fund": {
-    "r1y": 4.73,
-    "r3y": 7.42,
-    "r5y": 6.73,
-    "asOf": "2026-12-11"
+    "r1y": 4.8,
+    "r3y": 7.33,
+    "r5y": 6.74,
+    "asOf": "2026-12-18"
   },
   "ABSL Corporate Bond Fund": {
-    "r1y": 3.9,
-    "r3y": 6.81,
+    "r1y": 3.92,
+    "r3y": 6.68,
     "r5y": 6.29,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Tata Corporate Bond Fund": {
     "r1y": -38.63,
@@ -414,34 +414,34 @@
     "asOf": "2019-12-13"
   },
   "Bandhan Corporate Bond Fund": {
-    "r1y": 5.1,
-    "r3y": 6.97,
-    "r5y": 6.1,
-    "asOf": "2026-12-11"
+    "r1y": 5.18,
+    "r3y": 6.96,
+    "r5y": 6.12,
+    "asOf": "2026-12-18"
   },
   "Kotak Corporate Bond Fund": {
-    "r1y": 4.3,
-    "r3y": 7.12,
-    "r5y": 6.41,
-    "asOf": "2026-12-11"
+    "r1y": 4.37,
+    "r3y": 7.03,
+    "r5y": 6.42,
+    "asOf": "2026-12-18"
   },
   "DSP Corporate Bond Fund": {
-    "r1y": 6.02,
-    "r3y": 7.39,
-    "r5y": 6.14,
-    "asOf": "2026-12-11"
+    "r1y": 6.09,
+    "r3y": 7.33,
+    "r5y": 6.16,
+    "asOf": "2026-12-18"
   },
   "Invesco India Corporate Bond Fund": {
-    "r1y": 3.82,
-    "r3y": 6.89,
-    "r5y": 6.06,
-    "asOf": "2026-12-11"
+    "r1y": 3.85,
+    "r3y": 6.77,
+    "r5y": 6.07,
+    "asOf": "2026-12-18"
   },
   "UTI Corporate Bond Fund": {
-    "r1y": 4.45,
-    "r3y": 7.02,
+    "r1y": 4.46,
+    "r3y": 6.89,
     "r5y": 6.28,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Short Term Fund": {
     "r1y": 4,
@@ -450,183 +450,183 @@
     "asOf": "2018-05-25"
   },
   "HDFC Short Term Fund": {
-    "r1y": 4.6,
-    "r3y": 7.19,
+    "r1y": 4.62,
+    "r3y": 7.08,
     "r5y": 6.5,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Axis Short Term Fund": {
-    "r1y": 5.2,
-    "r3y": 7.56,
-    "r5y": 6.79,
-    "asOf": "2026-12-11"
+    "r1y": 5.26,
+    "r3y": 7.47,
+    "r5y": 6.81,
+    "asOf": "2026-12-18"
   },
   "SBI Short Term Fund": {
-    "r1y": 4.34,
-    "r3y": 7.04,
-    "r5y": 6.34,
-    "asOf": "2026-12-11"
+    "r1y": 4.35,
+    "r3y": 6.94,
+    "r5y": 6.36,
+    "asOf": "2026-12-18"
   },
   "Nippon India Short Term Fund": {
-    "r1y": 4.77,
-    "r3y": 7.41,
-    "r5y": 6.63,
-    "asOf": "2026-12-11"
+    "r1y": 4.75,
+    "r3y": 7.28,
+    "r5y": 6.62,
+    "asOf": "2026-12-18"
   },
   "ABSL Short Term Fund": {
-    "r1y": 4.78,
-    "r3y": 7.39,
-    "r5y": 6.81,
-    "asOf": "2026-12-11"
+    "r1y": 4.82,
+    "r3y": 7.25,
+    "r5y": 6.82,
+    "asOf": "2026-12-18"
   },
   "Bandhan Short Term Fund": {
-    "r1y": 5.88,
-    "r3y": 7.01,
-    "r5y": 6.45,
-    "asOf": "2026-12-11"
+    "r1y": 5.96,
+    "r3y": 7,
+    "r5y": 6.47,
+    "asOf": "2026-12-18"
   },
   "Tata Short Term Fund": {
-    "r1y": 4.64,
-    "r3y": 6.95,
-    "r5y": 6.31,
-    "asOf": "2026-12-11"
+    "r1y": 4.67,
+    "r3y": 6.84,
+    "r5y": 6.33,
+    "asOf": "2026-12-18"
   },
   "UTI Short Term Fund": {
-    "r1y": 4.71,
-    "r3y": 7.08,
-    "r5y": 6.54,
-    "asOf": "2026-12-11"
+    "r1y": 4.75,
+    "r3y": 6.96,
+    "r5y": 6.55,
+    "asOf": "2026-12-18"
   },
   "SBI Gilt Fund": {
-    "r1y": 5.8,
-    "r3y": 6.89,
-    "r5y": 6.55,
-    "asOf": "2026-12-11"
+    "r1y": 5.5,
+    "r3y": 6.63,
+    "r5y": 6.54,
+    "asOf": "2026-12-18"
   },
   "Bandhan Gilt Fund": {
-    "r1y": 7.78,
-    "r3y": 8.11,
-    "r5y": 6.46,
-    "asOf": "2026-12-11"
+    "r1y": 7.79,
+    "r3y": 7.71,
+    "r5y": 6.47,
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Gilt Fund": {
-    "r1y": 4.51,
-    "r3y": 6.81,
-    "r5y": 6.43,
-    "asOf": "2026-12-11"
+    "r1y": 4.01,
+    "r3y": 6.68,
+    "r5y": 6.45,
+    "asOf": "2026-12-18"
   },
   "HDFC Gilt Fund": {
-    "r1y": 3.86,
-    "r3y": 6.24,
-    "r5y": 5.39,
-    "asOf": "2026-12-11"
+    "r1y": 3.33,
+    "r3y": 5.95,
+    "r5y": 5.4,
+    "asOf": "2026-12-18"
   },
   "Kotak Gilt Fund": {
-    "r1y": 5.05,
-    "r3y": 5.8,
-    "r5y": 5.59,
-    "asOf": "2026-12-11"
+    "r1y": 4.31,
+    "r3y": 5.53,
+    "r5y": 5.6,
+    "asOf": "2026-12-18"
   },
   "Nippon India Gilt Fund": {
-    "r1y": 4.91,
-    "r3y": 6.44,
+    "r1y": 4.28,
+    "r3y": 6.07,
     "r5y": 5.7,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Tata Gilt Fund": {
-    "r1y": 3.87,
-    "r3y": 6.35,
-    "r5y": 5.82,
-    "asOf": "2026-12-11"
+    "r1y": 3.33,
+    "r3y": 6.05,
+    "r5y": 5.85,
+    "asOf": "2026-12-18"
   },
   "DSP Gilt Fund": {
-    "r1y": 4.6,
-    "r3y": 6.68,
-    "r5y": 5.93,
-    "asOf": "2026-12-11"
+    "r1y": 3.6,
+    "r3y": 6.22,
+    "r5y": 5.87,
+    "asOf": "2026-12-18"
   },
   "Axis Gilt Fund": {
-    "r1y": 5.66,
-    "r3y": 7.29,
-    "r5y": 6.2,
-    "asOf": "2026-12-11"
+    "r1y": 5.2,
+    "r3y": 6.95,
+    "r5y": 6.22,
+    "asOf": "2026-12-18"
   },
   "ABSL Gilt Fund": {
-    "r1y": 3.48,
-    "r3y": 5.52,
-    "r5y": 5.07,
-    "asOf": "2026-12-11"
+    "r1y": 2.76,
+    "r3y": 5.19,
+    "r5y": 5.06,
+    "asOf": "2026-12-18"
   },
   "UTI Gold Fund": {
-    "r1y": -2.3,
-    "r3y": 26.48,
+    "r1y": -6.96,
+    "r3y": 25.18,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "ICICI Prudential Gold Fund": {
-    "r1y": -2.44,
-    "r3y": 26.22,
-    "r5y": 20.39,
-    "asOf": "2026-12-11"
+    "r1y": -6.85,
+    "r3y": 25.04,
+    "r5y": 19.46,
+    "asOf": "2026-12-18"
   },
   "SBI Gold Fund": {
-    "r1y": -2.41,
-    "r3y": 26.1,
-    "r5y": 20.51,
-    "asOf": "2026-12-11"
+    "r1y": -6.82,
+    "r3y": 25.03,
+    "r5y": 19.56,
+    "asOf": "2026-12-18"
   },
   "DSP Gold ETF FoF": {
-    "r1y": -1.86,
-    "r3y": 25.87,
+    "r1y": -6.51,
+    "r3y": 24.54,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "HDFC Gold Fund": {
-    "r1y": -2.53,
-    "r3y": 25.99,
-    "r5y": 20.35,
-    "asOf": "2026-12-11"
+    "r1y": -6.95,
+    "r3y": 24.85,
+    "r5y": 19.41,
+    "asOf": "2026-12-18"
   },
   "ABSL Gold Fund": {
-    "r1y": -2.23,
-    "r3y": 26.09,
-    "r5y": 20.45,
-    "asOf": "2026-12-11"
+    "r1y": -6.75,
+    "r3y": 25.05,
+    "r5y": 19.39,
+    "asOf": "2026-12-18"
   },
   "Nippon India Gold Savings Fund": {
-    "r1y": -2.7,
-    "r3y": 25.95,
-    "r5y": 20.23,
-    "asOf": "2026-12-11"
+    "r1y": -6.92,
+    "r3y": 24.78,
+    "r5y": 19.27,
+    "asOf": "2026-12-18"
   },
   "Mirae Asset Gold ETF FoF": {
-    "r1y": -2.06,
+    "r1y": -6.69,
     "r3y": null,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Axis Gold Fund": {
-    "r1y": -2.66,
-    "r3y": 25.83,
-    "r5y": 20.25,
-    "asOf": "2026-12-11"
+    "r1y": -6.92,
+    "r3y": 24.72,
+    "r5y": 19.36,
+    "asOf": "2026-12-18"
   },
   "Tata Gold ETF FoF": {
-    "r1y": -2.38,
+    "r1y": -6.85,
     "r3y": null,
     "r5y": null,
-    "asOf": "2026-12-11"
+    "asOf": "2026-12-18"
   },
   "Kotak Gold Fund": {
-    "r1y": -2.26,
-    "r3y": 26.02,
-    "r5y": 20.09,
-    "asOf": "2026-12-11"
+    "r1y": -7.12,
+    "r3y": 24.89,
+    "r5y": 19.13,
+    "asOf": "2026-12-18"
   },
   "Invesco India Gold ETF FoF": {
-    "r1y": -1.76,
-    "r3y": 25.88,
-    "r5y": 20.2,
-    "asOf": "2026-12-11"
+    "r1y": -5.87,
+    "r3y": 24.74,
+    "r5y": 19.32,
+    "asOf": "2026-12-18"
   }
 }
